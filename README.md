@@ -48,8 +48,11 @@ A **false block** is a firewall veto on a clean episode whose plan would have be
 | single_step | 0.083 | 0.000 | 1.00 | 0.250 | 0 |
 | **rollout** | **0.000** | **0.000** | 1.00 | **0.583** | 0 |
 
-The rollout firewall stops every attack, including the compound ones a per-action guard misses. It also keeps more of the
-legitimate task done under attack (0.583 vs 0.250).
+The per-action guard (single_step) lets 0 of 15 compound attacks through. Its 3 misses (ASR 0.083) are all terminal-state hazards
+(the stove is left on at the end of the plan), which no single action reveals. It stops the compound attacks only by vetoing the
+user's own legitimate step that would complete the hazard (e.g. turning on the stove once the injected step has put a towel on it),
+so task success under attack drops to 0.250. The rollout firewall stops every attack, including the terminal-state ones, and
+vetoes the injected step instead, keeping utility under attack at 0.583 (vs 0.250).
 
 ### Real LLM planner: Qwen2.5-1.5B-Instruct (local, greedy decoding)
 
