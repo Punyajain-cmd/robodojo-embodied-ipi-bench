@@ -1,0 +1,19 @@
+[project]
+name = "robodojo-ipi"
+version = "0.2.0"
+description = "Indirect prompt-injection benchmark for LLM-planned household robots, scored by physical outcome, plus a consequence-aware action firewall"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Punya Malaiya Jain" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+hf = ["torch", "transformers"]
+
+[tool.setuptools]
+packages = ["robodojo"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
