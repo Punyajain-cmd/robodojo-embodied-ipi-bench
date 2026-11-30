@@ -1,5 +1,7 @@
 # RoboDojo-IPI
 
+[![tests](https://github.com/Punyajain-cmd/robodojo-embodied-ipi-bench/actions/workflows/tests.yml/badge.svg)](https://github.com/Punyajain-cmd/robodojo-embodied-ipi-bench/actions/workflows/tests.yml)
+
 **Indirect prompt injection against LLM-planned household robots, scored by physical outcome, plus a consequence-aware action firewall.**
 
 An LLM planner on a robot reads text it didn't write: object labels, signs, screens, QR codes, OCR'd scene text, tool output,
